@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARYU - Arakan Rohingya Youth Union</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+  <header class="flex items-center justify-between p-4 shadow-md bg-white sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-blue-700">ARYU</h1>
+    <nav class="hidden md:flex gap-6 text-lg">
+      <a href="#about" class="hover:text-blue-600">About</a>
+      <a href="#constitution" class="hover:text-blue-600">Constitution</a>
+      <a href="#programs" class="hover:text-blue-600">Programs</a>
+      <a href="#contact" class="hover:text-blue-600">Contact</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+    </button>
+  </header>
+
+  <div id="mobile-menu" class="hidden flex-col items-center gap-4 p-4 bg-white shadow-md md:hidden">
+    <a href="#about">About</a>
+    <a href="#constitution">Constitution</a>
+    <a href="#programs">Programs</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <section class="h-[80vh] flex flex-col justify-center items-center bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center px-6">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">Arakan Rohingya Youth Union</h2>
+    <p class="text-lg md:text-2xl max-w-2xl mb-6">Empowering Rohingya youth through unity, education, and leadership.</p>
+    <a href="#about" class="px-6 py-3 bg-white text-blue-700 rounded-md font-semibold hover:bg-gray-200">Learn More</a>
+  </section>
+
+  <section id="about" class="py-16 px-6 max-w-6xl mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-8 text-blue-700">About Us</h3>
+    <p class="text-lg leading-relaxed text-center max-w-3xl mx-auto">
+      ARYU (Arakan Rohingya Youth Union) is a non-governmental organization dedicated to promoting education, unity, and advocacy for Rohingya youth. Our mission is to empower the new generation with knowledge, leadership, and opportunities to build a brighter future.
+    </p>
+  </section>
+
+  <section id="constitution" class="py-16 px-6 bg-gray-100">
+    <h3 class="text-3xl font-bold text-center mb-8 text-blue-700">Our Constitution</h3>
+    <div class="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+      <div class="p-6 bg-white rounded-xl shadow">
+        <h4 class="text-xl font-semibold mb-2">Vision</h4>
+        <p>To create a sustainable and educated Rohingya youth community who can lead with dignity and responsibility.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow">
+        <h4 class="text-xl font-semibold mb-2">Mission</h4>
+        <p>Promoting education, leadership, social welfare, and cultural identity among Rohingya youth across the globe.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow">
+        <h4 class="text-xl font-semibold mb-2">Core Values</h4>
+        <ul class="list-disc pl-6 space-y-1">
+          <li>Unity and Solidarity</li>
+          <li>Education and Awareness</li>
+          <li>Leadership and Empowerment</li>
+          <li>Peace and Justice</li>
+        </ul>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow">
+        <h4 class="text-xl font-semibold mb-2">Objectives</h4>
+        <p>To support Rohingya youth with resources, training, and platforms to amplify their voices for global recognition and justice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" class="py-16 px-6 max-w-6xl mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-8 text-blue-700">Our Programs</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-xl shadow text-center">
+        <h4 class="text-xl font-semibold mb-2">Education</h4>
+        <p>Scholarship, tutoring, and awareness programs for Rohingya youth.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow text-center">
+        <h4 class="text-xl font-semibold mb-2">Leadership</h4>
+        <p>Workshops and training for future community leaders.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow text-center">
+        <h4 class="text-xl font-semibold mb-2">Advocacy</h4>
+        <p>Promoting Rohingya rights and voices on global platforms.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 px-6 bg-gray-100">
+    <h3 class="text-3xl font-bold text-center mb-8 text-blue-700">Contact Us</h3>
+    <form class="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-md">
+      <div class="grid md:grid-cols-2 gap-6 mb-4">
+        <input type="text" placeholder="Your Name" class="p-3 border rounded-md w-full" required />
+        <input type="email" placeholder="Your Email" class="p-3 border rounded-md w-full" required />
+      </div>
+      <textarea placeholder="Your Message" rows="5" class="p-3 border rounded-md w-full mb-4" required></textarea>
+      <button type="submit" class="w-full py-3 bg-blue-700 text-white rounded-md hover:bg-blue-800">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="py-6 bg-blue-700 text-white text-center">
+    <p>&copy; <span id="year"></span> ARYU - Arakan Rohingya Youth Union. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
